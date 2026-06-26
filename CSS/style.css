@@ -1,0 +1,36 @@
+
+
+.bricolage-grotesque-b {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.intro{
+  text-align: center;
+  color:black;
+  background-color: red;
+  animation: slidedown 1.5s ease-out;
+
+}
+ @keyframes slidedown {
+  from{
+    transform: translateY(-100px);
+    opacity: 0;
+    
+  }
+  to{
+    transform: translateY(0px);
+    opacity: 1;
+  }
+ }
+
+  
+ .footer{
+  text-align: center;
+  background-color: black;
+  color: white;
+ }
